@@ -1,10 +1,17 @@
 ### Monorepo
-  - [ ] pnpm workspaces
-  - [ ] yarn workspaces
-  - [ ] lerna
-  - [ ] @microsoft/rush
+  - [ ] [lerna](https://lerna.js.org/)
+  - [ ] [pnpm workspaces](https://pnpm.js.org/docs/en/workspace.html)
+  - [ ] [yarn workspaces](https://yarnpkg.com/lang/en/docs/workspaces/)
+  - [ ] [@microsoft/rush](https://rushjs.io/)
+  - [ ] [bolt](https://github.com/boltpkg/bolt)
 
 ### Type system
-  - [ ] ReasonML
-  - [ ] Typescript
-  - [ ] flow
+  - [ ] [ReasonML](https://reasonml.github.io/)
+  - [ ] [Typescript](https://www.typescriptlang.org/)
+  - [ ] [flow](https://flow.org/)
+
+### Bundler
+  - [ ] webpack
+  - [ ] parcel
+  - [ ] rollup
+  - [ ] browserify
