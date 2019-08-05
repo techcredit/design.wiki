@@ -2,7 +2,7 @@
   - [ ] [lerna](https://lerna.js.org/)
   - [ ] [pnpm workspaces](https://pnpm.js.org/docs/en/workspace.html)
   - [ ] [yarn workspaces](https://yarnpkg.com/lang/en/docs/workspaces/)
-  - [ ] [@microsoft/rush](https://rushjs.io/)
+  - [ ] [rush](https://rushjs.io/)
   - [ ] [bolt](https://github.com/boltpkg/bolt)
 
 ### Type system
