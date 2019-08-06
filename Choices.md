@@ -1,27 +1,31 @@
 ### License
-  - [x] AGPL v3
   - [ ] MIT
+  - [x] AGPL v3
 
 ### Monorepo
-  - [x] [pnpm workspaces](https://pnpm.js.org/docs/en/workspace.html)
-  - [ ] [yarn workspaces](https://yarnpkg.com/lang/en/docs/workspaces/)
   - [ ] [lerna](https://lerna.js.org/)
-  - [ ] [bit](https://github.com/teambit/bit)
+  - [ ] [yarn workspaces](https://yarnpkg.com/lang/en/docs/workspaces/)
+  - [x] [pnpm workspaces](https://pnpm.js.org/docs/en/workspace.html)
   - [ ] [rush](https://rushjs.io/)
+  - [ ] [bit](https://github.com/teambit/bit)
   - [ ] [bolt](https://github.com/boltpkg/bolt)
 
 ### Type system
-  - [x] [ReasonML](https://reasonml.github.io/)
   - [ ] [Typescript](https://www.typescriptlang.org/)
+  - [x] [ReasonML](https://reasonml.github.io/)
   - [ ] [flow](https://flow.org/)
 
+### Boilerplate generators
+  - [ ] Create React App
+  - [x] bsb -init
+
+### Code formatter
+  - [ ] prettier
+  - [x] refmt
+
 ### Bundler
+  - [ ] webpack
   - [ ] parcel
   - [ ] rollup
-  - [ ] no bundles + es modules
-  - [ ] webpack
   - [ ] browserify
-
-### Boilerplate generators
-  - [ ] bsb -init
-  - [ ] Create React App
+  - [ ] no bundles + es modules
