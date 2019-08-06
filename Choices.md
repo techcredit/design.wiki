@@ -1,3 +1,7 @@
+### License
+  - [ ] AGPL v3
+  - [ ] MIT
+
 ### Monorepo
   - [ ] [lerna](https://lerna.js.org/)
   - [ ] [pnpm workspaces](https://pnpm.js.org/docs/en/workspace.html)
