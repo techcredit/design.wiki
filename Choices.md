@@ -21,3 +21,7 @@
   - [ ] no bundles + es modules
   - [ ] webpack
   - [ ] browserify
+
+### Boilerplate generators
+  - [ ] bsb -init
+  - [ ] Create React App
