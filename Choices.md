@@ -16,7 +16,8 @@
   - [ ] [flow](https://flow.org/)
 
 ### Bundler
-  - [ ] webpack
   - [ ] parcel
   - [ ] rollup
+  - [ ] no bundles + es modules
+  - [ ] webpack
   - [ ] browserify
