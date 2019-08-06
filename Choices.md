@@ -19,11 +19,18 @@
   - [ ] Create React App
   - [x] bsb -init
 
+### Code host / reviews / issue-tracker
+  - [x] Github
+  - [ ] Gerrit
+  - [ ] GitLab
+
 ### CI
   - [x] [Travis](https://travis-ci.org)
-  - [ ] [CircleCI](https://circleci.com/)
   - [ ] [Jenkins](https://jenkins.io/)
+  - [ ] [AppVeyyor](https://www.appveyor.com/)
   - [ ] [Semaphore](https://semaphoreci.com/)
+  - [ ] [SailCI](https://sail.ci/)
+  - [ ] [CircleCI](https://circleci.com/)
 
 ### Code formatter
   - [ ] prettier
