@@ -19,6 +19,12 @@
   - [ ] Create React App
   - [x] bsb -init
 
+### CI
+  - [x] [Travis](https://travis-ci.org)
+  - [ ] [CircleCI](https://circleci.com/)
+  - [ ] [Jenkins](https://jenkins.io/)
+  - [ ] [Semaphore](https://semaphoreci.com/)
+
 ### Code formatter
   - [ ] prettier
   - [x] refmt
