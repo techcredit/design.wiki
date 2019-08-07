@@ -53,6 +53,7 @@
   - [ ] https://material-ui.com/
   - [ ] https://ant.design/docs/react/introduce
   - [ ] https://blueprintjs.com/
-  - [ ] https://reactstrap.github.io/
   - [ ] https://react.semantic-ui.com/
   - [ ] https://rebassjs.org/
+  - [ ] https://react-bootstrap.github.io/
+  - [ ] https://reactstrap.github.io/
