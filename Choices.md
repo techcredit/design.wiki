@@ -45,5 +45,6 @@
   - [ ] parcel
   - [ ] rollup
   - [ ] [microbundle](https://github.com/developit/microbundle)
+  - [ ] [bili](https://bili.egoist.sh/#/)
   - [ ] browserify
   - [ ] no bundles + es modules
