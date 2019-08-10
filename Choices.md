@@ -57,3 +57,7 @@
   - [ ] https://rebassjs.org/
   - [ ] https://react-bootstrap.github.io/
   - [ ] https://reactstrap.github.io/
+
+### Mobile webapp wrapper
+  - [ ] [Cordova](https://cordova.apache.org/)
+  - [ ] [Capacitor](https://capacitor.ionicframework.com/)
